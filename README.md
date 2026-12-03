@@ -19,6 +19,8 @@ Repository-level files provide continuity:
 - [October 2026 — Close the Loop](months/2026-10/README.md)
 - [November 2026 — Trust the Evidence, Not the Agent](months/2026-11/README.md)
 
+- [December 2026 — Make it resumable, then make it useful](months/2026-12/README.md)
+
 ## Principles
 
 - Practice over news consumption.

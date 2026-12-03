@@ -1,0 +1,5 @@
+# Reading queue (60 minutes)
+1. 15 min — [Google Open Source, Nov 5: Sandboxing Untrusted AI Agents at Scale](https://opensource.googleblog.com/2026/11/sandboxing-untrusted-ai-agents-at-scale.html). Primary engineering announcement. Extract the state/worker separation; skip deployment.
+2. 15 min — [c0ze agent evaluation](https://github.com/c0ze/agent-evaluation), runs Sep 23–Nov 19. Practitioner repository; inspect task/rubric design, not rankings.
+3. 15 min — [Bonfire Systems writing index](https://bonfiresystems.com/blog), Nov 4 deterministic document search article. Compare exact evidence with retrieval; no assumed performance gain.
+4. 15 min — [November 18 verification playbook digest](https://zeronoise.ai/posts/claude-code-teams-verification-playbook-and-practitioners-split-on-gpt-62-astra-wgc2gokmmvcksjm3/download/pdf#page=1). Secondary account; read verification section only. Optional context: [The Verge, Nov 24 Claude Ship coverage](https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests). Do not buy Team access.
